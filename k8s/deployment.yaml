@@ -1,0 +1,19 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: prakash-node
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: prakash-node
+  template:
+    metadata:
+      labels:
+        app: prakash-node
+    spec:
+      containers:
+      - name: prakash-node
+        image: prakashdevops/node:latest
+        ports:
+        - containerPort: 3000
