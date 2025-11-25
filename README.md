@@ -1,12 +1,17 @@
 # Prakash DevOps Project (Node + Docker + Kubernetes + Monitoring + CI/CD)
 
 This is a complete DevOps project with:
+
 CI/CD (GitHub Actions)
 
 Docker Build & Push
+
 Kubernetes Deployment
+
 Monitoring using Prometheus + Grafana
+
 Automation steps
+
 Simple Node.js application
 
 # Tech Stack
@@ -46,14 +51,19 @@ microk8s kubectl apply -f k8s/service.yaml
 # Monitoring 
 
 Enable monitoring:
+
 microk8s enable prometheus
 
 Acess Grafana:
+
 microk8s kubectl port-forward svc/grafana 3000:3000 -n monitoring
 
 Login:
 
 Username: admin
+
 Password: prom-operator
-🌐 Project Link
+
+# 🌐 Project Link
+
 👉 https://github.com/Sivaprakash-tech/Prakash-Devops-project
